@@ -1,8 +1,8 @@
 # HISPlayer MacOS SDK Release Notes
 
 ### Version 2.12.0
-##### December 1, 2026
-- [Improvement] Improved video rendering stability for Windows with DirectX11.
+##### December 11, 2026
+- [Improvement] Improved software robustness.
 
 ### Version 2.11.0
 ##### September 23, 2026
