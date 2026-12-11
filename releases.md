@@ -1,5 +1,9 @@
 # HISPlayer MacOS SDK Release Notes
 
+### Version 2.12.0
+##### December 11, 2026
+- [Improvement] Improved software robustness.
+
 ### Version 2.11.0
 ##### September 23, 2026
 - [Added] Support for Unreal Engine 5.8.
